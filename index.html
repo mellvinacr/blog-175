@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Society Papers - Cloud Architecture</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        body: ['Lora', 'serif'],
+                    },
+                    colors: {
+                        paper: '#f4ece1',
+                        ink: '#36322e',
+                        gold: '#b89a67',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#e5ddd3] font-body text-ink min-h-screen py-10 px-4">
+
+    <div class="mx-auto max-w-5xl bg-paper p-8 md:p-14 border-t-8 border-gold shadow-2xl relative">
+        
+        <header class="text-center border-b border-gold pb-6 mb-10">
+            <div class="flex justify-between text-xs uppercase tracking-[0.3em] font-bold text-gold mb-4 border-b border-gold/30 pb-2">
+                <span>Cloud Computing Edition</span>
+                <span>Informatika Itenas</span>
+            </div>
+            <h1 class="font-serif italic text-6xl md:text-7xl text-ink mb-2">The Cloud Society</h1>
+            <p class="font-serif italic text-lg text-gray-600">Membangun Masa Depan dengan Amazon Web Services</p>
+        </header>
+
+        <div class="space-y-12">
+            <article>
+                <h3 class="font-serif text-3xl mb-4 border-b border-gold/50 inline-block">Chapter I: Tentang AWS</h3>
+                <p class="text-justify leading-relaxed">
+                    Amazon Web Services (AWS) adalah platform cloud paling komprehensif di dunia yang menawarkan lebih dari 200 layanan unggulan dari pusat data secara global. Platform ini memberikan fleksibilitas, skalabilitas, dan keandalan bagi pengembang untuk membangun berbagai jenis aplikasi mulai dari blog sederhana hingga infrastruktur perusahaan besar.
+                </p>
+            </article>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 border-y border-gold/30 py-8">
+                <article>
+                    <h3 class="font-serif text-2xl mb-3 text-gold italic">Amazon EC2</h3>
+                    <p class="text-sm leading-relaxed text-justify">
+                        Berperan sebagai tulang punggung infrastruktur (Infrastruktur Dasar). Amazon EC2 menyediakan kapasitas komputasi yang aman di cloud, di mana web server Apache diinstal untuk menyajikan konten blog ini kepada pembaca[cite: 19, 24].
+                    </p>
+                </article>
+
+                <article>
+                    <h3 class="font-serif text-2xl mb-3 text-gold italic">Amazon S3</h3>
+                    <p class="text-sm leading-relaxed text-justify">
+                        Berfungsi sebagai gudang penyimpanan data yang bersifat privat. S3 digunakan untuk menyimpan cadangan (backup) seluruh konten blog guna memastikan integritas data tetap terjaga meskipun terjadi kendala pada server utama[cite: 25, 27].
+                    </p>
+                </article>
+            </div>
+
+            <article>
+                <h3 class="font-serif text-3xl mb-4 border-b border-gold/50 inline-block">Chapter II: Implementasi Arsitektur</h3>
+                <p class="text-justify leading-relaxed">
+                    Arsitektur ini dapat digunakan untuk mengelola portal informasi yang stabil. Dengan memisahkan antara server (EC2) dan penyimpanan cadangan (S3), sistem menjadi lebih tahan terhadap kehilangan data. Penggunaan GitHub sebagai <i>source control</i> juga memungkinkan pengembang untuk menerapkan alur kerja CI/CD secara sederhana namun efektif[cite: 34, 35].
+                </p>
+            </article>
+        </div>
+
+        <footer class="mt-12 text-center pt-8 border-t border-gold/30">
+            <p class="italic font-serif text-gold text-lg">152023175 - mellvinacr</p>
+        </footer>
+
+        <div class="absolute top-0 left-0 w-2 h-full bg-gold/10"></div>
+        <div class="absolute top-0 right-0 w-2 h-full bg-gold/10"></div>
+    </div>
+
+</body>
+</html>
